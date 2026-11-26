@@ -1,0 +1,6 @@
+{
+  "name": "Hastle Free - Free Online Tools Platform",
+  "description": "Fast, private, and free online utility platform for image compression, resizing, conversion, text analysis, and calculators. Zero hassle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
